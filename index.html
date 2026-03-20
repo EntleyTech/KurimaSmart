@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KurimaSmart</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#f8fafc" />
+    <link rel="apple-touch-icon" href="/icon-192x192.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .forecast-container::-webkit-scrollbar,
+      .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+      }
+      .forecast-container,
+      .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+       @keyframes bounce {
+        0%, 100% {
+          transform: translateY(-10%);
+          animation-timing-function: cubic-bezier(0.8,0,1,1);
+        }
+        50% {
+          transform: translateY(0);
+          animation-timing-function: cubic-bezier(0,0,0.2,1);
+        }
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.0",
+    "vite": "https://aistudiocdn.com/vite@^7.1.12"
+  }
+}
+</script>
+</head>
+  <body class="bg-slate-50 antialiased">
+    <div id="root"></div>
+    <script>
+      // This is a simplified way to simulate environment variables in a browser environment for this demo.
+      // In a real-world application, this would be handled by a build process (e.g., Vite, Webpack).
+      var process = {
+        env: {
+          API_KEY: 'AIzaSyAFOWPq4zHlFgchQhuh6_zbO_ESBxOhz0g'
+        }
+      };
+    </script>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

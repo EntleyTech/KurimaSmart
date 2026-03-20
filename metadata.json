@@ -1,0 +1,9 @@
+{
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ],
+  "name": "Kurima Smart",
+  "description": ""
+}

@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.kurimasmart.app",
+  "appName": "KurimaSmart",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

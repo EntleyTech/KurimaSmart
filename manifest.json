@@ -1,0 +1,22 @@
+{
+  "short_name": "KurimaSmart",
+  "name": "KurimaSmart: Your Farming Assistant",
+  "description": "Your all-in-one smart farming assistant. Get weather forecasts, use calculators, and get AI help to boost your yields.",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#f8fafc",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#f8fafc"
+}
